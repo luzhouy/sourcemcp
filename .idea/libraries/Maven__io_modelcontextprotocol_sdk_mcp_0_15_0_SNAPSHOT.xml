@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Maven: io.modelcontextprotocol.sdk:mcp:0.15.0-SNAPSHOT">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../maven/apache-maven-3.8.8-bin/apache-maven-3.8.8/repository/io/modelcontextprotocol/sdk/mcp/0.15.0-SNAPSHOT/mcp-0.15.0-20251014.080214-8.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../maven/apache-maven-3.8.8-bin/apache-maven-3.8.8/repository/io/modelcontextprotocol/sdk/mcp/0.15.0-SNAPSHOT/mcp-0.15.0-20251014.080214-8-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../maven/apache-maven-3.8.8-bin/apache-maven-3.8.8/repository/io/modelcontextprotocol/sdk/mcp/0.15.0-SNAPSHOT/mcp-0.15.0-20251014.080214-8-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

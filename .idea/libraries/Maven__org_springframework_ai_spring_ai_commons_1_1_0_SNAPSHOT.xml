@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Maven: org.springframework.ai:spring-ai-commons:1.1.0-SNAPSHOT">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../maven/apache-maven-3.8.8-bin/apache-maven-3.8.8/repository/org/springframework/ai/spring-ai-commons/1.1.0-SNAPSHOT/spring-ai-commons-1.1.0-20251027.065010-729.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../maven/apache-maven-3.8.8-bin/apache-maven-3.8.8/repository/org/springframework/ai/spring-ai-commons/1.1.0-SNAPSHOT/spring-ai-commons-1.1.0-20251027.065010-729-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../maven/apache-maven-3.8.8-bin/apache-maven-3.8.8/repository/org/springframework/ai/spring-ai-commons/1.1.0-SNAPSHOT/spring-ai-commons-1.1.0-20251027.065010-729-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

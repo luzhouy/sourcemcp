@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Maven: org.springframework.ai:spring-ai-autoconfigure-mcp-server-webmvc:1.1.0-SNAPSHOT">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../maven/apache-maven-3.8.8-bin/apache-maven-3.8.8/repository/org/springframework/ai/spring-ai-autoconfigure-mcp-server-webmvc/1.1.0-SNAPSHOT/spring-ai-autoconfigure-mcp-server-webmvc-1.1.0-20251025.001854-360.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../../maven/apache-maven-3.8.8-bin/apache-maven-3.8.8/repository/org/springframework/ai/spring-ai-autoconfigure-mcp-server-webmvc/1.1.0-SNAPSHOT/spring-ai-autoconfigure-mcp-server-webmvc-1.1.0-20251025.001854-360-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../maven/apache-maven-3.8.8-bin/apache-maven-3.8.8/repository/org/springframework/ai/spring-ai-autoconfigure-mcp-server-webmvc/1.1.0-SNAPSHOT/spring-ai-autoconfigure-mcp-server-webmvc-1.1.0-20251025.001854-360-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
